@@ -5,35 +5,35 @@
       "kod": "NR",
       "nazwa": "Niezapominajka Rzeszów Rejtana",
       "data_stanu": "2026-10-27",
-      "zmieniono": "2026-11-23T05:55",
+      "zmieniono": "2026-11-30T05:55",
       "oferty": []
     },
     {
       "kod": "NM",
       "nazwa": "Niezapominajka Rzeszów (ul. Mickiewicza 12)",
       "data_stanu": "2026-10-27",
-      "zmieniono": "2026-11-23T05:56",
+      "zmieniono": "2026-11-30T05:56",
       "oferty": []
     },
     {
       "kod": "DM",
       "nazwa": "Dr.Max (ul. 3-go Maja 16, Rzeszów)",
       "data_stanu": "2026-10-27",
-      "zmieniono": "2026-11-23T05:56",
+      "zmieniono": "2026-11-30T05:56",
       "oferty": []
     },
     {
       "kod": "AG",
       "nazwa": "Apteki Gemini (ul. Kolejowa, Rzeszów)",
       "data_stanu": "2026-10-27",
-      "zmieniono": "2026-11-23T05:56",
+      "zmieniono": "2026-11-30T05:56",
       "oferty": []
     },
     {
       "kod": "TL",
       "nazwa": "Apteka Twoje Leki (ul. Pułaskiego, Rzeszów)",
       "data_stanu": "2026-11-10",
-      "zmieniono": "2026-11-26T13:21",
+      "zmieniono": "2026-11-30T05:56",
       "oferty": [
         {
           "id": "aurora_black-jelly_27_10g",
@@ -144,11 +144,11 @@
           "thc": "0.27"
         },
         {
-          "id": "canopy-growth_florida-kush_25_xg",
+          "id": "canopy-growth_florida-kush_25_15g",
           "klucz": "canopy-growth_florida-kush_25",
           "cena": 555,
-          "opak_g": null,
-          "cena_g": null,
+          "opak_g": 15,
+          "cena_g": 37,
           "stan": "dużo (15+)",
           "nowosc": false,
           "producent": "Canopy Growth",
@@ -377,7 +377,7 @@
       "kod": "AP",
       "nazwa": "Apteka Pomocna (ul. Lwowska 64, Rzeszów)",
       "data_stanu": "2026-10-27",
-      "zmieniono": "2026-11-23T05:57",
+      "zmieniono": "2026-11-30T05:56",
       "oferty": [
         {
           "id": "aurora_chemango-kush_29_10g",
