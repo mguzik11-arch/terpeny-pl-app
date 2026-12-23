@@ -454,7 +454,7 @@
       "kod": "TL",
       "nazwa": "Apteka Twoje Leki (ul. Pułaskiego, Rzeszów)",
       "data_stanu": "2026-11-10",
-      "zmieniono": "2026-12-22T15:14",
+      "zmieniono": "2026-12-23T16:17",
       "oferty": [
         {
           "id": "aurora_black-jelly_27_10g",
@@ -877,6 +877,18 @@
           "thc": "0.22"
         },
         {
+          "id": "tilray_mango_22_xg",
+          "klucz": "tilray_mango_22",
+          "cena": 457,
+          "opak_g": 15,
+          "cena_g": 30.47,
+          "stan": "średnio (5–14)",
+          "nowosc": false,
+          "producent": "Tilray",
+          "nazwa": "Mango",
+          "thc": "0.22"
+        },
+        {
           "id": "tilray_master-kush_18_15g",
           "klucz": "tilray_master-kush_18",
           "cena": 344,
@@ -910,6 +922,18 @@
           "nowosc": false,
           "producent": "Tilray",
           "nazwa": "Master Kush",
+          "thc": "0.22"
+        },
+        {
+          "id": "s-lab_pink-kush_22_15g",
+          "klucz": "s-lab_pink-kush_22",
+          "cena": 431,
+          "opak_g": 15,
+          "cena_g": 28.73,
+          "stan": "średnio (5–14)",
+          "nowosc": false,
+          "producent": "S-Lab",
+          "nazwa": "Pink Kush",
           "thc": "0.22"
         }
       ]
